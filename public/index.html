@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>SENSOR o'yinchoqlar — Mini Do'kon</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header class="store-hero">
+      <div class="hero-banner">
+        <div class="hero-brand">
+          <div class="brand-logo" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="42" height="42" fill="none">
+              <circle cx="24" cy="18" r="6" fill="#FFFFFF" />
+              <path d="M40 11l2.2 4.5 5 .7-3.6 3.5.8 5-4.4-2.3-4.4 2.3.8-5-3.6-3.5 5-.7L40 11z" fill="#FFFFFF" />
+              <rect x="26" y="27" width="12" height="12" rx="3" transform="rotate(-12 32 33)" fill="#FFFFFF" />
+              <path d="M12 30c0 12 8 20 18 23-3-6-4-11-4-16-4-2-9-5-14-7z" fill="#FFFFFF" />
+              <path d="M52 30c0 12-8 20-18 23 3-6 4-11 4-16 4-2 9-5 14-7z" fill="#FFFFFF" />
+            </svg>
+          </div>
+          <div class="brand-text">
+            <h1>SENSOR</h1>
+            <span>o'yinchoqlar</span>
+          </div>
+        </div>
+        <div class="hero-slogan">Bolalik o‘yin bilan go‘zal!</div>
+      </div>
+
+      <div class="store-meta-card">
+        <div class="store-avatar">
+          <img id="storeAvatar" src="https://images.uzum.uz/d80qer21146tv06v99d0/shop_avatar_56_low.jpg" alt="SENSOR o'yinchoqlar" onerror="this.style.display='none'" />
+        </div>
+        <div class="store-info">
+          <div class="store-title-row">
+            <h2 id="storeName">SENSOR o'yinchoqlar</h2>
+            <span class="verified-badge">✓ Uzum</span>
+          </div>
+          <div class="store-stats">
+            <span>⭐ <strong id="storeRating">4.8</strong> (<span id="storeReviews">4 957</span> sharh)</span>
+            <span>•</span>
+            <span>📦 <strong id="storeOrders">23 549</strong> buyurtma</span>
+          </div>
+        </div>
+        <a id="uzumStoreLink" href="https://uzum.uz/uz/shop/sensortoys" target="_blank" rel="noopener" class="uzum-pill-btn">
+          Uzum ↗
+        </a>
+      </div>
+    </header>
+
+    <section class="controls-section">
+      <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input id="searchInput" type="search" placeholder="Sensor o'yinchoqlarni qidirish..." autocomplete="off" />
+        <button id="clearSearchBtn" class="clear-btn hidden" aria-label="Tozalash">✕</button>
+      </div>
+      <div id="categoryChips" class="category-chips" role="tablist"></div>
+    </section>
+
+    <main class="catalog-section">
+      <div class="section-header">
+        <h3 id="catalogTitle">Barcha o'yinchoqlar</h3>
+        <span id="productCount" class="count-pill">0 ta</span>
+      </div>
+      <div id="productGrid" class="product-grid"></div>
+      <div id="emptyState" class="empty-state hidden">
+        <div class="empty-emoji">🧸</div>
+        <p>Hech narsa topilmadi</p>
+        <button id="resetFiltersBtn" class="secondary-btn">Filtrlarni tozalash</button>
+      </div>
+    </main>
+
+    <div id="bottomCartBar" class="bottom-cart-bar hidden">
+      <div class="cart-bar-info">
+        <span class="cart-bar-count"><strong id="cartBarCount">0</strong> ta mahsulot</span>
+        <span class="cart-bar-total" id="cartBarTotal">0 so'm</span>
+      </div>
+      <button id="openCartBtn" class="primary-btn">Savatni ko'rish →</button>
+    </div>
+  </div>
+
+  <div id="productModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-sheet">
+      <div class="sheet-handle"></div>
+      <button id="closeProductModal" class="modal-close" aria-label="Yopish">✕</button>
+      <div id="productModalBody"></div>
+    </div>
+  </div>
+
+  <div id="cartModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-sheet">
+      <div class="sheet-handle"></div>
+      <button id="closeCartModal" class="modal-close" aria-label="Yopish">✕</button>
+      <div id="cartModalBody"></div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
